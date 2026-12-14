@@ -1,0 +1,20 @@
+=== Reading this book in the app
+--- About this page
+kw: protected book · no summary
+This page is a gateway to a book, not a summary. “رسائل من القرآن” (Rasa'il min al-Qur'an) is a book by Adham Sharqawi, protected by the rights of its author and publisher. It is therefore neither reproduced nor summarized in the app: a summary of our own could distort religious content, and the library does not want to invent anything in this field.
+
+What the app offers is a reader for your own copy. You add it yourself from your device, and it never leaves that device: it is not uploaded, published or shared with other readers.
+
+> À retenir | This sheet does not contain the text of the book. It lets you read your PDF copy comfortably, without distributing it.
+
+--- Adding and reading your copy
+kw: PDF button · pages · bookmarks
+To read the book, tap the “Add my PDF” button at the top of this page and choose the file on your device. It opens right away in the reader. The same file then reopens with “Read my PDF,” at the page where you left off.
+
+The reader offers two modes: continuous scrolling, or pages one at a time with horizontal swiping. For a book in Arabic, the page direction can be set right to left, and swiping follows that direction. You can add bookmarks, jump to a specific page, enlarge the text, change the theme (day, sepia, night) and, if the file contains text, search it. A scanned PDF cannot be searched: it is read as a series of pages.
+
+- Add the PDF once per device: it stays saved on that device.
+- Pages mode: swipe horizontally to turn pages.
+- The reader's ☰ menu gives access to bookmarks, zoom, theme and search.
+
+> Question clé | On which device do you read this book most often? Add your copy there to find it again at the right page.

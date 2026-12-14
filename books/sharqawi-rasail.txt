@@ -1,0 +1,32 @@
+id: sharqawi-rasail
+t: رسائل من القرآن
+o: رسائل من القرآن
+a: Adham Sharqawi
+y: 0
+cat: Réflexions
+section: Islamiques
+p: ≈ 270 p.
+c: --b3
+center: À lire dans votre exemplaire
+pitch: Livre de réflexions inspirées du Coran, d'Adham Sharqawi. Cette page ne le résume pas : ajoutez votre exemplaire PDF pour le lire dans le lecteur de l'application.
+
+=== Lire ce livre dans l'application
+--- À propos de cette page
+kw: livre protégé · pas de résumé
+Cette page est une porte d'entrée vers un livre, pas un résumé. « رسائل من القرآن » (Rasa'il min al-Qur'an) est un livre d'Adham Sharqawi, protégé par les droits de son auteur et de son éditeur. Il n'est donc ni reproduit ni résumé dans l'application : un résumé de notre main risquerait de déformer un propos religieux, et la bibliothèque ne veut rien inventer dans ce domaine.
+
+Ce que l'application vous apporte, c'est un lecteur pour votre propre exemplaire. Vous l'ajoutez vous-même depuis votre appareil, et il ne quitte jamais celui-ci : il n'est ni envoyé, ni publié, ni partagé avec d'autres lecteurs.
+
+> À retenir | Cette fiche ne contient pas le texte du livre. Elle vous permet de lire votre exemplaire PDF dans de bonnes conditions, sans le diffuser.
+
+--- Ajouter et lire votre exemplaire
+kw: bouton PDF · pages · signets
+Pour lire le livre, touchez le bouton « Ajouter mon PDF » en haut de cette page et choisissez le fichier sur votre appareil. Il s'ouvre aussitôt dans le lecteur. Le même fichier se rouvre ensuite avec « Lire mon PDF », à la page où vous vous étiez arrêté.
+
+Le lecteur propose deux modes : le défilement continu, ou les pages une par une avec glissement horizontal. Pour un livre en arabe, le sens des pages se règle de droite à gauche, et le glissement suit ce sens. Vous pouvez poser des signets, sauter à une page précise, agrandir le texte, changer le thème (jour, sépia, nuit) et, si le fichier contient du texte, y faire une recherche. Un PDF scanné ne se recherche pas : il se lit comme une suite de pages.
+
+- Ajoutez le PDF une fois par appareil : il reste enregistré sur celui-ci.
+- Mode pages : glissez horizontalement pour tourner les pages.
+- Le menu ☰ du lecteur donne accès aux signets, au zoom, au thème et à la recherche.
+
+> Question clé | Sur quel appareil lisez-vous ce livre le plus souvent ? Ajoutez-y votre exemplaire pour le retrouver à la bonne page.

@@ -1,6 +1,7 @@
 {
  "pages": "≈ \\1 pp.",
  "cats": {
+  "Réflexions": "Reflections",
   "Fondamentaux": "Fundamentals",
   "Équipes": "Teams",
   "Stratégie": "Strategy",
@@ -632,6 +633,15 @@
   "résultats": "results",
   "Aucun résultat.": "No results.",
   "page": "page",
+  "Carte du jour": "Card of the day",
+  "Aujourd'hui": "Today",
+  "Carte favorite": "Favorite card",
+  "Ouvrir dans le mushaf": "Open in the mushaf",
+  "Question pour méditer": "A question to reflect on",
+  "Où retrouvez-vous ce sens dans votre journée d'aujourd'hui ?": "Where do you find this meaning in your day today?",
+  "Mes cartes favorites": "My favorite cards",
+  "Données indisponibles.": "Data unavailable.",
+  "Une carte par jour · 85 cartes": "One card a day · 85 cards",
   "Chercher une sourate…": "Search a surah…",
   "Réduire le texte": "Smaller text",
   "Agrandir le texte": "Larger text",

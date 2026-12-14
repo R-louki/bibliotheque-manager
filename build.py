@@ -2,7 +2,7 @@ import json, re, sys, pathlib
 
 ROOT = pathlib.Path(__file__).parent
 ORDER = ["drucker-eff", "grove", "scott", "lencioni", "collins", "sinek", "covey",
-         "goldsmith", "kahneman", "christensen", "ocean", "antunes-korda", "drucker-mgmt",
+         "goldsmith", "kahneman", "christensen", "ocean", "antunes-korda", "sharqawi-rasail", "drucker-mgmt",
          "womack-lean", "liker", "goldratt", "ohno", "rother-shook", "rother-kata",
          "zhuo", "marquet", "doerr", "horowitz", "mcchrystal",
          "carnegie", "patterson", "voss", "cialdini", "newport", "clear",
@@ -118,6 +118,7 @@ def build_quran(site):
     import re
     (qd / "s").mkdir(parents=True)
     if (src / "fonts").exists(): shutil.copytree(src / "fonts", qd / "fonts")
+    if (src / "tamal.json").exists(): shutil.copy(src / "tamal.json", qd / "tamal.json")   # cartes « تأمل اليوم »
     # ---- pages du mushaf (604) : chaque verset est placé sur sa page ; un verset à cheval sur deux pages est coupé
     # au prorata des lignes occupées sur chaque page (les données du Complexe donnent page et lignes par verset, pas par mot)
     (qd / "p").mkdir()

@@ -1,6 +1,7 @@
 {
  "pages": "≈ \\1 صفحة",
  "cats": {
+  "Réflexions": "تأملات",
   "Fondamentaux": "الأساسيات",
   "Équipes": "الفرق",
   "Stratégie": "الاستراتيجية",
@@ -633,6 +634,15 @@
   "résultats": "نتيجة",
   "Aucun résultat.": "لا توجد نتائج.",
   "page": "صفحة",
+  "Carte du jour": "بطاقة اليوم",
+  "Aujourd'hui": "اليوم",
+  "Carte favorite": "بطاقة مفضلة",
+  "Ouvrir dans le mushaf": "فتح في المصحف",
+  "Question pour méditer": "سؤال للتدبّر",
+  "Où retrouvez-vous ce sens dans votre journée d'aujourd'hui ?": "أين تجد هذا المعنى في يومك اليوم؟",
+  "Mes cartes favorites": "بطاقاتي المفضلة",
+  "Données indisponibles.": "البيانات غير متاحة.",
+  "Une carte par jour · 85 cartes": "بطاقة كل يوم · 85 بطاقة",
   "Chercher une sourate…": "ابحث عن سورة…",
   "Réduire le texte": "تصغير الخط",
   "Agrandir le texte": "تكبير الخط",
