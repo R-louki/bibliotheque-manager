@@ -117,3 +117,7 @@ html[dir="rtl"] #hall h2.h-h{animation:none;background:none;color:#fff}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .ui-dot,.ui-flow,.ui-conf{display:none}
 }
+
+/* ---- Écran de connexion : la colonne ne dépasse plus la largeur du téléphone (coupé à gauche en arabe) ---- */
+.authbox,.authcard,.authcard form,.authcard form>div,.authcard .field{grid-template-columns:minmax(0,1fr);min-width:0}
+.authcard .btn{white-space:normal}
