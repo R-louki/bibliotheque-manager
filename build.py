@@ -247,7 +247,7 @@ def page(lang, out_html, root):
         "<meta name=\"apple-mobile-web-app-capable\" content=\"yes\">\n<meta name=\"apple-mobile-web-app-title\" content=\"" + title + "\">\n"
         "<style>html{color-scheme:light}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>\n"
         + (qfont(root) if QURAN_ON else "") + head + sep + "\n<script src=\"" + root + "vendor/supabase.js\"></script>\n"
-        "<script>window.SUPA_CFG=" + json.dumps(CFG) + ";window.QURAN=" + json.dumps(QURAN_CFG) + ";window.LANG=" + json.dumps(lang) + ";window.SITE_ROOT=" + json.dumps(root) + ";window.I18N=" + json.dumps(ui, ensure_ascii=False).replace("</", "<\\/") + ";</script>\n</head>\n<body>\n" + body.lstrip("\n") + "\n</body>\n</html>\n")
+        "<script>window.SUPA_CFG=" + json.dumps(CFG) + ";window.QURAN=" + json.dumps(QURAN_CFG) + ";window.LANG=" + json.dumps(lang) + ";window.SITE_ROOT=" + json.dumps(root) + ";window.I18N=" + json.dumps(ui, ensure_ascii=False).replace("</", "<\\/") + ";</script>\n</head>\n<body>\n" + body.lstrip("\n") + "\n<link rel=\"stylesheet\" href=\"" + root + "ui.css\">\n<script src=\"" + root + "ui.js\"></script>\n</body>\n</html>\n")
 
 TR_UI = {}
 pages = {}
@@ -265,6 +265,7 @@ if SITE.exists():
     src = pathlib.Path("/tmp/claude-0/-home-claude/23635339-aa1c-5e6c-bc9b-58e1161d2c2a/scratchpad/sb/package/dist/umd")
     for f in src.glob("*.js"): shutil.copy(f, v / f.name)
     (SITE / ".nojekyll").write_text("")
+    for f in ("ui.css", "ui.js"): shutil.copy(ROOT / f, SITE / f)   # mise à jour d'interface (navigation, boutons, animations)
     # Textes français alignés (traduction au toucher des pages EN/AR) : un fichier par livre, chargé à la demande.
     # Chaque nœud EN/AR a exactement la même suite de blocs que le français (vérifié : 871 nœuds sur 871).
     frd = SITE / "frtext"

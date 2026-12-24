@@ -26,6 +26,10 @@ Ce fichier sert de mémoire du projet pour reprendre le travail dans une nouvell
 - `i18n/<lang>/books/<id>.json` — titres, mots-clés, quiz traduits (40/40 faits).
 - `i18n/<lang>/full/<id>.txt` — **texte complet traduit** (même format que `books/` sans l'en-tête). Doit avoir exactement le même nombre de branches et de nœuds que la fiche FR, dans le même ordre. Les labels d'encadrés restent en français (`> À retenir |` …) : l'interface les traduit.
 
+## Mise à jour d'interface (`ui.css`, `ui.js`)
+- Chargés après le gabarit par `build.py` (et mis en cache par `pwa.py`) : onglets des sections en haut de l'accueil, grille de thèmes à la place du carrousel, boutons harmonisés, bouton « Commencer la lecture », animations (coupées si l'appareil demande moins de mouvement).
+- Retirer les deux lignes de chargement dans `build.py` rend l'ancienne interface.
+
 ## Sections et accueil immersif
 - Chaque fiche peut avoir `section: Business | Islamiques | Scientifiques | Histoire` (défaut : Business, voir `build.py`). `cat` reste la sous-catégorie ; `catId` (FR, ajouté par `build.py`) sert aux icônes.
 - L'accueil est un « hall » plein écran (`#hall` dans `template.html`, bloc « Accueil immersif ») : une scène illustrée par section, glissement entre sections, carrousel de thèmes. Toucher un thème ou « Voir les N livres » ouvre la liste existante (mode `browse`, filtres `sec`/`cat`) ; « ← Sections » revient au hall.
