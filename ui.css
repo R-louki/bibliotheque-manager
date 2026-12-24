@@ -59,6 +59,13 @@
 }
 @media (min-width:1100px){#home.hallmode #hall .h-strip{grid-template-columns:repeat(5,minmax(0,1fr))}#hall h2.h-h{font-size:56px}}
 
+/* Arabe (droite à gauche) : texte à droite, illustration à gauche */
+html[dir="rtl"] #hall .h-ttl{direction:rtl}
+html[dir="rtl"] #hall .h-card{align-items:flex-end}
+html[dir="rtl"] #hall .h-fade{transform:scaleX(-1)}
+@media (min-width:900px){html[dir="rtl"] #hall .h-art svg{margin-left:0;margin-right:auto}}
+html[dir="rtl"] #hall h2.h-h{animation:none;background:none;color:#fff}
+
 /* ---- Boutons harmonisés ---- */
 .btn,.tbtn{font-family:var(--body);font-weight:600;border-radius:10px;min-height:44px;transition:transform .15s,background-color .25s,color .25s,box-shadow .25s}
 .tbtn{height:44px;min-width:44px;font-size:14px}
